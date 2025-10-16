@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Editor for iOS",
+  "description": "An AI-powered image editing application with an iOS-inspired interface. Upload a photo, provide a text prompt to describe your desired changes, and let the AI generate a new version of your image. Built with Gemini's 'nano banana' model.",
+  "requestFramePermissions": []
+}
